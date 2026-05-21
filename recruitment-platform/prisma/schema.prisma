@@ -1,0 +1,93 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Job {
+  id               Int           @id @default(autoincrement())
+  title            String
+  slug             String        @unique
+  country          String
+  category         String
+  experience       String
+  salary           String
+  location         String
+  description      String
+  requirements     String
+  responsibilities String
+  postedAt         DateTime      @default(now())
+  status           JobStatus     @default(OPEN)
+  applications     Application[]
+}
+
+enum JobStatus {
+  OPEN
+  CLOSED
+  PENDING
+}
+
+model Application {
+  id             Int                 @id @default(autoincrement())
+  job            Job                 @relation(fields: [jobId], references: [id])
+  jobId          Int
+  firstName      String
+  lastName       String
+  email          String
+  phone          String
+  country        String
+  cvUrl          String?
+  message        String
+  whatsapp       String?
+  status         ApplicationStatus   @default(PENDING)
+  visaStatus     VisaStatus         @default(APPLIED)
+  interviewDate  DateTime?
+  notes          ApplicationNote[]
+  createdAt      DateTime            @default(now())
+  updatedAt      DateTime            @updatedAt
+}
+
+enum ApplicationStatus {
+  PENDING
+  REVIEW
+  INTERVIEW
+  OFFER
+  HIRED
+  REJECTED
+}
+
+enum VisaStatus {
+  APPLIED
+  PROCESSING
+  APPROVED
+  ON_HOLD
+  REJECTED
+}
+
+model ApplicationNote {
+  id            Int         @id @default(autoincrement())
+  application   Application @relation(fields: [applicationId], references: [id])
+  applicationId Int
+  author        String
+  content       String
+  createdAt     DateTime    @default(now())
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  role      UserRole @default(RECRUITER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+enum UserRole {
+  ADMIN
+  MANAGER
+  RECRUITER
+  VIEWER
+}

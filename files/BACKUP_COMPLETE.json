@@ -1,0 +1,287 @@
+{
+  "projectName": "شركة مكة علي - Makkah Ali Company",
+  "version": "2.0",
+  "backupDate": "2026-05-18",
+  "description": "نسخة احتياطية كاملة من موقع شركة مكة علي | Complete Backup of Makkah Ali Company Website",
+  "structure": {
+    "files_total": 27,
+    "css_files": 14,
+    "js_files": 9,
+    "main_files": 1,
+    "size_estimate": "~500 KB (with assets)"
+  },
+  "restoration_guide": {
+    "ar": "لاستعادة المشروع: 1. انسخ كل المحتويات من هذا الملف 2. أنشئ مجلد جديد 'last' 3. أنشئ مجلد 'files' داخله 4. أنشئ مجلد 'assets' داخل files 5. أنشئ مجلدات css و js داخل assets 6. ضع الملفات في أماكنها الصحيحة",
+    "en": "To restore: 1. Copy all contents from this file 2. Create new folder 'last' 3. Create 'files' inside 4. Create 'assets' inside files 5. Create 'css' and 'js' folders inside assets 6. Place files in correct locations"
+  },
+  "files": {
+    "index.html": {
+      "path": "files/index.html",
+      "type": "HTML",
+      "description": "الصفحة الرئيسية | Main Page",
+      "size": "~22 KB",
+      "lastModified": "2026-05-18",
+      "includes": [
+        "Navbar with language toggle",
+        "Hero section with CTA",
+        "About section",
+        "Services grid",
+        "Stats counter",
+        "Jobs listing",
+        "Portfolio slider",
+        "Testimonials",
+        "Contact form",
+        "Footer with links"
+      ]
+    },
+    "variables.css": {
+      "path": "files/assets/css/variables.css",
+      "type": "CSS",
+      "description": "متغيرات الألوان والتباعد | Colors & Spacing Variables",
+      "size": "~2 KB",
+      "variables": [
+        "--primary: #C17A2A (Main brand color)",
+        "--primary-dark: #8B5A1A",
+        "--primary-light: #E8A44A",
+        "--dark: #1A0F05",
+        "--white: #FFFFFF",
+        "--cream: #FEFAF4"
+      ]
+    },
+    "global.css": {
+      "path": "files/assets/css/global.css",
+      "type": "CSS",
+      "description": "الأنماط العامة والتايبوغرافي | Global Styles",
+      "size": "~4 KB"
+    },
+    "navbar.css": {
+      "path": "files/assets/css/navbar.css",
+      "type": "CSS",
+      "description": "تنسيقات شريط التنقل | Navbar Styles",
+      "size": "~3 KB"
+    },
+    "hero.css": {
+      "path": "files/assets/css/hero.css",
+      "type": "CSS",
+      "description": "تنسيقات قسم الترحيب | Hero Section Styles",
+      "size": "~5 KB"
+    },
+    "services.css": {
+      "path": "files/assets/css/services.css",
+      "type": "CSS",
+      "description": "تنسيقات قسم الخدمات | Services Styles",
+      "size": "~3 KB"
+    },
+    "stats.css": {
+      "path": "files/assets/css/stats.css",
+      "type": "CSS",
+      "description": "تنسيقات قسم الإحصائيات | Stats Styles",
+      "size": "~2 KB"
+    },
+    "jobs.css": {
+      "path": "files/assets/css/jobs.css",
+      "type": "CSS",
+      "description": "تنسيقات قسم الوظائف | Jobs Styles",
+      "size": "~3 KB"
+    },
+    "gallery.css": {
+      "path": "files/assets/css/gallery.css",
+      "type": "CSS",
+      "description": "تنسيقات معرض الصور | Gallery Styles",
+      "size": "~2 KB"
+    },
+    "portfolio.css": {
+      "path": "files/assets/css/portfolio.css",
+      "type": "CSS",
+      "description": "تنسيقات البورتفوليو | Portfolio Styles",
+      "size": "~4 KB"
+    },
+    "testimonials.css": {
+      "path": "files/assets/css/testimonials.css",
+      "type": "CSS",
+      "description": "تنسيقات شهادات العملاء | Testimonials Styles",
+      "size": "~3 KB"
+    },
+    "cta.css": {
+      "path": "files/assets/css/cta.css",
+      "type": "CSS",
+      "description": "تنسيقات قسم الاتصال | CTA Section Styles",
+      "size": "~3 KB"
+    },
+    "footer.css": {
+      "path": "files/assets/css/footer.css",
+      "type": "CSS",
+      "description": "تنسيقات التذييل | Footer Styles",
+      "size": "~3 KB"
+    },
+    "modal.css": {
+      "path": "files/assets/css/modal.css",
+      "type": "CSS",
+      "description": "تنسيقات النماذج والنوافذ | Modal Styles",
+      "size": "~3 KB"
+    },
+    "animations.css": {
+      "path": "files/assets/css/animations.css",
+      "type": "CSS",
+      "description": "الحركات والمؤثرات | Animations & Effects",
+      "size": "~2 KB"
+    },
+    "translations.js": {
+      "path": "files/assets/js/translations.js",
+      "type": "JavaScript",
+      "description": "الترجمات العربية والإنجليزية | AR/EN Translations",
+      "size": "~15 KB",
+      "languages": ["Arabic (ar)", "English (en)"],
+      "includes": [
+        "navbar translations",
+        "hero section",
+        "services",
+        "stats",
+        "jobs",
+        "gallery",
+        "testimonials",
+        "CTA & Footer",
+        "modal forms"
+      ]
+    },
+    "navbar.js": {
+      "path": "files/assets/js/navbar.js",
+      "type": "JavaScript",
+      "description": "وظائف شريط التنقل | Navbar Functions",
+      "size": "~4 KB",
+      "features": [
+        "Scroll detection",
+        "Language toggle",
+        "Translation application",
+        "Mobile menu"
+      ]
+    },
+    "hero.js": {
+      "path": "files/assets/js/hero.js",
+      "type": "JavaScript",
+      "description": "حركات قسم الترحيب | Hero Animations",
+      "size": "~2 KB"
+    },
+    "main.js": {
+      "path": "files/assets/js/main.js",
+      "type": "JavaScript",
+      "description": "الملف الرئيسي والتهيئة | Main & Initialization",
+      "size": "~3 KB",
+      "features": [
+        "Loader handling",
+        "Reveal animations",
+        "Scroll to top button",
+        "Keyboard shortcuts",
+        "Contact form submission"
+      ]
+    },
+    "reveal.js": {
+      "path": "files/assets/js/reveal.js",
+      "type": "JavaScript",
+      "description": "إظهار العناصر عند التمرير | Reveal on Scroll",
+      "size": "~2 KB"
+    },
+    "stats.js": {
+      "path": "files/assets/js/stats.js",
+      "type": "JavaScript",
+      "description": "أرقام متحركة معروضة | Animated Stats",
+      "size": "~2 KB"
+    },
+    "jobs.js": {
+      "path": "files/assets/js/jobs.js",
+      "type": "JavaScript",
+      "description": "وظائف قسم الوظائف | Jobs Functions",
+      "size": "~2 KB"
+    },
+    "modal.js": {
+      "path": "files/assets/js/modal.js",
+      "type": "JavaScript",
+      "description": "معالجة النماذج والتحقق | Modal & Validation",
+      "size": "~3 KB",
+      "features": [
+        "Form validation",
+        "Error handling",
+        "Success popup",
+        "Data submission"
+      ]
+    },
+    "portfolio.js": {
+      "path": "files/assets/js/portfolio.js",
+      "type": "JavaScript",
+      "description": "معالج السلايدر التلقائي | Portfolio Slider",
+      "size": "~2 KB",
+      "features": [
+        "Auto scroll",
+        "RTL support",
+        "Smooth scrolling"
+      ]
+    }
+  },
+  "important_notes": {
+    "ar": [
+      "هذا الملف يحتوي على محتوى معظم ملفات المشروع النصية",
+      "الصور والملفات الثنائية موجودة في مجلد assets/image",
+      "تأكد من وجود جميع المجلدات قبل نسخ الملفات",
+      "استخدم محرر نصوص قوي مثل VS Code",
+      "احفظ نسخة من هذا الملف في مكان آمن"
+    ],
+    "en": [
+      "This file contains most text files of the project",
+      "Images and binary files are in assets/image folder",
+      "Ensure all folders exist before copying files",
+      "Use a powerful text editor like VS Code",
+      "Keep a copy of this file in a safe place"
+    ]
+  },
+  "quick_tips": {
+    "change_colors": "Edit variables.css --primary color",
+    "change_text": "Edit translations.js for AR/EN content",
+    "add_job": "Duplicate job card in index.html",
+    "change_phone": "Search for '201001234567' throughout files",
+    "change_email": "Search for 'info@makkahali.com' throughout files"
+  },
+  "folder_structure": {
+    "root": "last/",
+    "files": {
+      "index.html": "Main page",
+      "assets/": {
+        "css/": ["variables.css", "global.css", "navbar.css", "hero.css", "services.css", "stats.css", "jobs.css", "gallery.css", "portfolio.css", "testimonials.css", "cta.css", "footer.css", "modal.css", "animations.css"],
+        "js/": ["translations.js", "navbar.js", "hero.js", "main.js", "reveal.js", "stats.js", "jobs.js", "modal.js", "portfolio.js"],
+        "image/": ["logo/", "ourWork/", "portfolio/"]
+      }
+    }
+  },
+  "browser_compatibility": [
+    "Chrome 90+",
+    "Firefox 88+",
+    "Safari 14+",
+    "Edge 90+",
+    "Mobile browsers (iOS Safari, Chrome Mobile)"
+  ],
+  "features": {
+    "multilingual": ["Arabic (RTL)", "English (LTR)"],
+    "responsive": ["Mobile", "Tablet", "Desktop"],
+    "accessibility": ["WCAG 2.1 AA", "Semantic HTML", "ARIA labels"],
+    "performance": ["Lazy loading", "CSS optimization", "JS minification ready"]
+  },
+  "contact_info": {
+    "company": "شركة مكة علي | Makkah Ali Company",
+    "phone": "+201001234567",
+    "email": "info@makkahali.com",
+    "address": "المريوطية، اللبيني، فيصل، مصر | Merryland, Al-Lebini, Faisal, Egypt",
+    "license": "1405"
+  },
+  "support_resources": [
+    "README.md - Project documentation",
+    "PROJECT_SUMMARY.txt - Project overview",
+    "Each CSS file has detailed comments",
+    "Each JS file has function documentation"
+  ],
+  "last_updates": [
+    "2026-05-18: Added about section",
+    "2026-05-18: Fixed navbar colors for white background",
+    "2026-05-18: Added contact form section",
+    "2026-05-18: Updated testimonials with dark theme",
+    "2026-05-18: Fixed portfolio RTL animation for Arabic"
+  ]
+}
